@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        form{
+            background-color: rgba(50, 50, 147, 0.477);
+        }
+        legend{
+            font-weight: bold;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        input,select{
+            width: 25%;
+            height: 25px;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <form>
+        <fieldset>
+            <legend>REGISTRATION FORM</legend>
+        <label for="fname">first name</label><br>
+       <input type="text" id="fname" name="fname" placeholder="your name"><br><br>
+
+       <label for="second">second name</label><br>
+       <input type="text" id="second" name="second" placeholder="your second name"><br><br>
+
+       
+       <label for="larst">larst name</label><br>
+       <input type="text" id="larst" name="larst" placeholder="your larst name"><br><br>
+
+        <label for="country">country</label><br>
+        <select id="country" name="country">
+
+            <option value="America">America</option>
+            <option value="kenya">kenya</option>
+
+            <option value="india">india</option>
+            <option value="Canada">Canada</option>
+            <option value="Australia">Australia</option>
+            <option value="Zambia">Zambia</option>        </select><br><br>
+
+            
+             <label for="gender">gender</label><br>
+        <select id="gender" name="gender">
+
+            <option value="male">male</option>
+            <option value="femele">femele</option>
+            <option value="others">others</option>
+
+        </select><br><br>
+
+         <label for="Phonenumber">Phone number </label><br>
+       <input type="number" id="Phonenumber" name="Phonenumber" placeholder="enter exactly 10 digits"><br><br>
+
+       <label for="Email">Enter your E-mail</label><br>
+       <input type="text" id="Email" name="Email" placeholder="your E-mail"><br><br>
+       
+       <label for="Password">Password</label><br>
+       <input type="text" id="Password" name="Password" placeholder="your Password"><br><br>
+       <Button onclick="click" style="margin-left: 20px;">submit</Button>
+       <Button onclick="click" style="margin-left: 150px;">Cancel</Button> 
+
+      </fieldset>  
+    </form>
+</body>
+</html>
